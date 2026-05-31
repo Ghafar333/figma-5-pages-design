@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Use Cases — Positivus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="mainNav">
+  <div class="nav-logo" onclick="location.href='index.html'">
+  <img src="/images/Frame 9.png" alt="Positivus">
+  </div>
+  <ul class="nav-links">
+    <li><a href="about.html">About us</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="usecases.html" class="active">Use Cases</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="blog.html">Blog</a></li>
+  </ul>
+  <button class="nav-cta" onclick="location.href='index.html#contact'">Request a Quote</button>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMenu()">🏠 Home</a>
+  <a href="about.html" onclick="toggleMenu()">👥 About us</a>
+  <a href="services.html" onclick="toggleMenu()">⚙️ Services</a>
+  <a href="usecases.html" onclick="toggleMenu()">📊 Use Cases</a>
+  <a href="pricing.html" onclick="toggleMenu()">💰 Pricing</a>
+  <a href="blog.html" onclick="toggleMenu()">📝 Blog</a>
+  <a href="index.html#contact" class="mob-cta" onclick="toggleMenu()">Request a Quote →</a>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div>
+    <h1>Proven Success<br>Stories</h1>
+    <p>Real results for real businesses. Explore how we've helped companies like yours achieve measurable growth through strategic digital marketing.</p>
+  </div>
+  <img src="/images/proven sucsess.jpg" alt="Success Stories" style="border-radius:28px;max-width:80%;height:auto;display:block;margin:0 auto;">
+
+</div>
+
+<!-- FEATURED CASE -->
+<section class="container" style="padding-top:0;">
+  <div class="featured-case reveal">
+    <div>
+      <h3>⚡ Featured Success Story</h3>
+      <h2>Building Success for a Leading E-Commerce Brand</h2>
+      <p>A national e-commerce brand came to us struggling with high customer acquisition costs and declining organic traffic. We redesigned their full-funnel strategy and delivered remarkable results within 12 months.</p>
+      <button class="btn-green">Read Full Case Study</button>
+    </div>
+    <div class="stats-2x2">
+      <div class="stat2"><div class="n">300%</div><p>Traffic increase</p></div>
+      <div class="stat2"><div class="n">150%</div><p>Revenue growth</p></div>
+      <div class="stat2"><div class="n">75%</div><p>Lower CPC</p></div>
+      <div class="stat2"><div class="n">800%</div><p>ROI on ad spend</p></div>
+    </div>
+  </div>
+
+  <div class="section-head reveal"><h2>All Success Stories</h2><p>Browse our full portfolio of client wins across industries.</p></div>
+  <div class="cases-grid">
+    <div class="case-card reveal">
+      <span class="cc-tag">E-Commerce</span>
+      <h3>E-Commerce Fashion Brand</h3>
+      <p>SEO and PPC overhaul resulted in 3x organic traffic and 65% lower cost per acquisition within 6 months.</p>
+      <a href="#" class="read-more">Read more <i class="fa fa-arrow-right" style="font-size:11px;"></i></a>
+    </div>
+    <div class="case-card reveal">
+      <span class="cc-tag">Restaurant</span>
+      <h3>Local Restaurant Chain</h3>
+      <p>Targeted local SEO and Google Ads drove 50% more foot traffic and a 25% boost in online reservations.</p>
+      <a href="#" class="read-more">Read more <i class="fa fa-arrow-right" style="font-size:11px;"></i></a>
+    </div>
+    <div class="case-card reveal">
+      <span class="cc-tag">Healthcare</span>
+      <h3>Healthcare Provider Network</h3>
+      <p>Content marketing and email sequences increased patient inquiries by 120% and reduced no-shows by 30%.</p>
+      <a href="#" class="read-more">Read more <i class="fa fa-arrow-right" style="font-size:11px;"></i></a>
+    </div>
+    <div class="case-card reveal">
+      <span class="cc-tag">B2B SaaS</span>
+      <h3>B2B Software Company</h3>
+      <p>First-page rankings for competitive keywords drove a 200% increase in qualified inbound leads.</p>
+      <a href="#" class="read-more">Read more <i class="fa fa-arrow-right" style="font-size:11px;"></i></a>
+    </div>
+    <div class="case-card reveal">
+      <span class="cc-tag">Real Estate</span>
+      <h3>Real Estate Agency</h3>
+      <p>Social media and video content strategy increased property listing inquiries by 85% in 4 months.</p>
+      <a href="#" class="read-more">Read more <i class="fa fa-arrow-right" style="font-size:11px;"></i></a>
+    </div>
+    <div class="case-card reveal">
+      <span class="cc-tag">Education</span>
+      <h3>Online Education Platform</h3>
+      <p>Email nurture sequence and PPC campaigns boosted course enrollment by 175% year over year.</p>
+      <a href="#" class="read-more">Read more <i class="fa fa-arrow-right" style="font-size:11px;"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="container" style="padding-top:20px;">
+  <div class="section-head reveal"><h2>Testimonials</h2><p>What our clients say about working with us.</p></div>
+  <div class="testi-wrap reveal">
+    <div class="testi-viewport">
+      <div class="testi-track" id="ucTrack">
+        <div class="testi-card">
+          <div class="testi-bubble"><p>"The ROI we've seen from Positivus's campaigns has been extraordinary. They genuinely understand our industry and consistently over-deliver on results."</p></div>
+          <div class="testi-author"><h4>David Chen</h4><span>Head of Growth at FashionHub</span></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-bubble"><p>"Positivus helped us go from invisible online to ranking #1 for our most important keywords. Patient bookings are up significantly."</p></div>
+          <div class="testi-author"><h4>Dr. Amanda Ross</h4><span>Director at CareFirst Health</span></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-bubble"><p>"Their email marketing expertise is world-class. Open rates improved from 14% to 38% and our course sales doubled within a quarter."</p></div>
+          <div class="testi-author"><h4>Marcus Lee</h4><span>Co-Founder at LearnFast</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-controls">
+      <button onclick="slideTesti('ucTrack','ucDots',-1)"><i class="fa fa-arrow-left"></i></button>
+      <div class="testi-dots" id="ucDots">
+        <div class="tdot active" onclick="goTesti('ucTrack','ucDots',0)"></div>
+        <div class="tdot" onclick="goTesti('ucTrack','ucDots',1)"></div>
+        <div class="tdot" onclick="goTesti('ucTrack','ucDots',2)"></div>
+      </div>
+      <button onclick="slideTesti('ucTrack','ucDots',1)"><i class="fa fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="container" style="padding-top:0;">
+  <div class="cta-banner reveal" style="background:var(--green);">
+    <div>
+      <h2>Let's Create Your Next Success Story</h2>
+      <p>Ready to achieve results like these? Our team is ready to build a custom strategy for your business.</p>
+      <a href="index.html#contact" class="btn-dark">Book a Strategy Call</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo"><img src="/images/Frame 9.png"></div>
+      <div class="footer-nav">
+        <a href="about.html">About us</a>
+        <a href="services.html">Services</a>
+        <a href="usecases.html">Use Cases</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 Positivus. All Rights Reserved.</p><a href="#">Privacy Policy</a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

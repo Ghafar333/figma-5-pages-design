@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — Positivus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="mainNav">
+  <div class="nav-logo" onclick="location.href='index.html'">
+   <img src="/images/Frame 9.png" alt="Positivus">
+  </div>
+  <ul class="nav-links">
+    <li><a href="about.html">About us</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="usecases.html">Use Cases</a></li>
+    <li><a href="pricing.html" class="active">Pricing</a></li>
+    <li><a href="blog.html">Blog</a></li>
+  </ul>
+  <button class="nav-cta" onclick="location.href='index.html#contact'">Request a Quote</button>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMenu()">🏠 Home</a>
+  <a href="about.html" onclick="toggleMenu()">👥 About us</a>
+  <a href="services.html" onclick="toggleMenu()">⚙️ Services</a>
+  <a href="usecases.html" onclick="toggleMenu()">📊 Use Cases</a>
+  <a href="pricing.html" onclick="toggleMenu()">💰 Pricing</a>
+  <a href="blog.html" onclick="toggleMenu()">📝 Blog</a>
+  <a href="index.html#contact" class="mob-cta" onclick="toggleMenu()">Request a Quote →</a>
+</div>
+
+<!-- PRICING -->
+<section class="container">
+  <div class="section-head reveal"><h2>Pricing</h2><p>Choose a plan that fits your business needs. All plans include dedicated account management and transparent monthly reporting.</p></div>
+
+  <div class="plans-grid">
+    <div class="plan-card reveal">
+      <div class="plan-name">Basic Plan</div>
+      <div class="plan-price"><sup>$</sup>500<sub>/month</sub></div>
+      <div class="plan-desc">Perfect for small businesses just starting their digital marketing journey.</div>
+      <button class="plan-btn-dark filled" onclick="location.href='index.html#contact'">Get Started</button>
+      <button class="plan-btn-dark" onclick="location.href='index.html#contact'">Request a Quote</button>
+      <ul class="plan-features">
+        <li>Basic audit and strategy</li>
+        <li>SEO optimization (5 keywords)</li>
+        <li>Monthly performance report</li>
+        <li>Email support</li>
+        <li>Google Analytics setup</li>
+        <li>1 social media platform</li>
+      </ul>
+    </div>
+    <div class="plan-card featured reveal">
+      <div class="plan-badge">Most Popular</div>
+      <div class="plan-name">Pro Plan</div>
+      <div class="plan-price"><sup>$</sup>1,000<sub>/month</sub></div>
+      <div class="plan-desc">The complete solution for growing businesses ready to scale.</div>
+      <button class="plan-btn-dark filled" onclick="location.href='index.html#contact'">Get Started</button>
+      <button class="plan-btn-dark" onclick="location.href='index.html#contact'">Request a Quote</button>
+      <ul class="plan-features">
+        <li>Full strategy development</li>
+        <li>SEO optimization (20 keywords)</li>
+        <li>PPC campaign management</li>
+        <li>Bi-weekly performance reports</li>
+        <li>Dedicated account manager</li>
+        <li>3 social media platforms</li>
+        <li>Email marketing (2 campaigns/month)</li>
+        <li>Priority support</li>
+      </ul>
+    </div>
+    <div class="plan-card reveal">
+      <div class="plan-name">Elite Plan</div>
+      <div class="plan-price"><sup>$</sup>2,000<sub>/month</sub></div>
+      <div class="plan-desc">Full-service digital marketing for established businesses targeting aggressive growth.</div>
+      <button class="plan-btn-dark filled" onclick="location.href='index.html#contact'">Get Started</button>
+      <button class="plan-btn-dark" onclick="location.href='index.html#contact'">Request a Quote</button>
+      <ul class="plan-features">
+        <li>Custom growth strategy</li>
+        <li>Unlimited SEO keywords</li>
+        <li>Advanced PPC across all platforms</li>
+        <li>Weekly performance reviews</li>
+        <li>Senior dedicated strategist</li>
+        <li>All social media platforms</li>
+        <li>Email marketing (8 campaigns/month)</li>
+        <li>Content creation (4 pieces/month)</li>
+        <li>Custom analytics dashboard</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section-head reveal"><h2>Frequently Asked Questions</h2></div>
+  <div class="faq-list">
+    <div class="faq-item open reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">Are there any additional fees or charges that may apply? <button class="faq-toggle">−</button></div>
+      <div class="faq-a">No hidden fees — ever. The price you see is the price you pay. Any additional services outside your plan scope are discussed and agreed upon before any work begins.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">Can I change or cancel my plan at any time? <button class="faq-toggle">+</button></div>
+      <div class="faq-a">Yes, you can upgrade, downgrade, or cancel your plan with 30 days notice. We don't believe in locking clients into long-term contracts — we earn your business every month.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">Do you offer a free trial or consultation? <button class="faq-toggle">+</button></div>
+      <div class="faq-a">Absolutely. We offer a complimentary 30-minute strategy consultation for all new prospects. This helps us understand your goals and recommend the right plan before any commitment.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">How do you onboard and manage your clients? <button class="faq-toggle">+</button></div>
+      <div class="faq-a">We begin with a thorough onboarding call where we learn your business inside out. You'll be assigned a dedicated account manager who becomes your primary point of contact throughout the engagement.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">Are your services guaranteed to deliver results? <button class="faq-toggle">+</button></div>
+      <div class="faq-a">While digital marketing results depend on many factors, we set clear KPIs at the start of every engagement and provide transparent reporting. If we're not hitting targets, we adjust the strategy — at no extra cost.</div>
+    </div>
+    <div class="faq-item reveal">
+      <div class="faq-q" onclick="toggleFaq(this)">Do you offer contract-based or monthly retainer-based pricing? <button class="faq-toggle">+</button></div>
+      <div class="faq-a">We operate on monthly retainers with no long-term contracts required. For large-scale projects (website builds, brand campaigns), we can offer fixed-scope project pricing upon request.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo"><img src="/images/Frame 9.png" alt="Positivus"></div>
+      <div class="footer-nav">
+        <a href="about.html">About us</a>
+        <a href="services.html">Services</a>
+        <a href="usecases.html">Use Cases</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-mid">
+      <div class="footer-contact">
+        <h5>Contact us:</h5>
+        <p>Email: info@positivus.com</p>
+        <p>Phone: 555-567-8901</p>
+        <p>Address: 1234 Main St, Moonstone City 12345</p>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Subscribe to our newsletter</h5>
+        <div class="newsform">
+          <input type="email" placeholder="Your email address">
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 Positivus. All Rights Reserved.</p><a href="#">Privacy Policy</a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

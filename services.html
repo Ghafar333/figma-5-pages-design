@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Positivus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="mainNav">
+  <div class="nav-logo" onclick="location.href='index.html'">
+   <img src="/images/Frame 9.png" alt="Positivus">
+  </div>
+  <ul class="nav-links">
+    <li><a href="about.html">About us</a></li>
+    <li><a href="services.html" class="active">Services</a></li>
+    <li><a href="usecases.html">Use Cases</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="blog.html">Blog</a></li>
+  </ul>
+  <button class="nav-cta" onclick="location.href='index.html#contact'">Request a Quote</button>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMenu()">🏠 Home</a>
+  <a href="about.html" onclick="toggleMenu()">👥 About us</a>
+  <a href="services.html" onclick="toggleMenu()">⚙️ Services</a>
+  <a href="usecases.html" onclick="toggleMenu()">📊 Use Cases</a>
+  <a href="pricing.html" onclick="toggleMenu()">💰 Pricing</a>
+  <a href="blog.html" onclick="toggleMenu()">📝 Blog</a>
+  <a href="index.html#contact" class="mob-cta" onclick="toggleMenu()">Request a Quote →</a>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div>
+    <h1>Expert Digital<br>Marketing Services</h1>
+    <p>Comprehensive digital marketing solutions tailored to your business goals. From SEO to social media, we have the expertise to grow your online presence.</p>
+  </div>
+<img src="/images/digital.jpg" alt="Digital Marketing" style="border-radius:28px;max-width:100%;height:100%;">
+</div>
+
+<!-- SERVICE DETAILS -->
+<section class="container" style="padding-top:0;">
+  <div class="section-head reveal"><h2>How We Work</h2><p>Our proven SEO process delivers sustainable organic growth for your business.</p></div>
+
+  <div class="service-detail reveal">
+    <div class="sd-icon">🔍</div>
+    <div>
+      <h3>Search Engine Optimization</h3>
+      <p>We build sustainable organic visibility through technical excellence, authoritative content, and strategic link building. Our SEO campaigns are data-driven and tailored to your specific industry and competitive landscape.</p>
+      <ul class="steps-list">
+        <li>Technical SEO Audit & Fixes</li>
+        <li>Keyword Research & Strategy</li>
+        <li>On-Page Optimization</li>
+        <li>Content Creation & Optimization</li>
+        <li>Link Building</li>
+        <li>Monthly Reporting</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="service-detail reveal">
+    <div class="sd-icon" style="background:var(--dark);">💰</div>
+    <div>
+      <h3>Pay-Per-Click Advertising</h3>
+      <p>Maximize ROI with precision-targeted paid campaigns across Google, Bing, and display networks. We optimize every dollar of your ad spend through rigorous A/B testing and conversion tracking.</p>
+      <ul class="steps-list">
+        <li>Campaign Strategy & Setup</li>
+        <li>Keyword Bidding & Budget Management</li>
+        <li>Ad Copy & Creative Testing</li>
+        <li>Landing Page Optimization</li>
+        <li>Conversion Tracking</li>
+        <li>Bi-weekly Performance Reports</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="service-detail reveal">
+    <div class="sd-icon">📱</div>
+    <div>
+      <h3>Social Media Marketing</h3>
+      <p>Build authentic connections with your audience across Instagram, LinkedIn, Facebook, TikTok, and more. We create scroll-stopping content and community-driven campaigns that convert followers into customers.</p>
+      <ul class="steps-list">
+        <li>Social Media Audit & Strategy</li>
+        <li>Content Calendar & Creation</li>
+        <li>Community Management</li>
+        <li>Paid Social Advertising</li>
+        <li>Influencer Partnerships</li>
+        <li>Analytics & Insights</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="service-detail reveal">
+    <div class="sd-icon" style="background:#f3f3f3;">✉️</div>
+    <div>
+      <h3>Email Marketing</h3>
+      <p>Email delivers the highest ROI of any digital channel. We design automated sequences, engaging newsletters, and targeted campaigns that nurture leads and retain customers.</p>
+      <ul class="steps-list">
+        <li>Email Strategy & List Segmentation</li>
+        <li>Template Design & Copywriting</li>
+        <li>Automation Workflows</li>
+        <li>A/B Testing</li>
+        <li>Deliverability Optimization</li>
+        <li>Revenue Attribution Reporting</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="service-detail reveal">
+    <div class="sd-icon">✍️</div>
+    <div>
+      <h3>Content Creation</h3>
+      <p>Great content drives every other marketing channel. Our team of writers, designers, and videographers produce high-quality content that educates your audience and establishes your authority.</p>
+      <ul class="steps-list">
+        <li>Content Strategy & Planning</li>
+        <li>Blog Posts & Long-Form Articles</li>
+        <li>Video Scripts & Production Guidance</li>
+        <li>Infographics & Visual Assets</li>
+        <li>Case Studies & White Papers</li>
+        <li>SEO-Optimized Web Copy</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="service-detail reveal">
+    <div class="sd-icon" style="background:var(--dark);">📊</div>
+    <div>
+      <h3>Analytics and Tracking</h3>
+      <p>Data is the backbone of every successful marketing program. We implement robust tracking, build custom dashboards, and turn raw data into actionable insights you can act on immediately.</p>
+      <ul class="steps-list">
+        <li>Google Analytics 4 Setup</li>
+        <li>Custom Dashboard Creation</li>
+        <li>Conversion Funnel Analysis</li>
+        <li>Attribution Modeling</li>
+        <li>Competitor Benchmarking</li>
+        <li>Monthly Strategy Reviews</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="container" style="padding-top:0;">
+  <div class="cta-banner reveal">
+    <div>
+      <h2>Ready to Start Marketing?</h2>
+      <p>Let's discuss which services are the right fit for your business goals and budget.</p>
+      <a href="pricing.html" class="btn-dark">View Pricing Plans</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo"><img src="/images/Frame 9.png" alt="Positivus"></div>
+      <div class="footer-nav">
+        <a href="about.html">About us</a>
+        <a href="services.html">Services</a>
+        <a href="usecases.html">Use Cases</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 Positivus. All Rights Reserved.</p><a href="#">Privacy Policy</a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

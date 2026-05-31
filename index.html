@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Positivus — Digital Marketing Agency</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ════════════════════ NAVBAR ════════════════════ -->
+<nav class="navbar" id="mainNav">
+  <div class="nav-logo" onclick="showPage('home')">
+  
+    <img src="/images/Frame 9.png" alt="Positivus">
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="about.html" data-page="about">About us</a></li>
+    <li><a href="services.html" data-page="services">Services</a></li>
+    <li><a href="usecases.html" data-page="usecases">Use Cases</a></li>
+    <li><a href="pricing.html" data-page="pricing">Pricing</a></li>
+    <li><a href="blog.html" data-page="blog">Blog</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.querySelector('#contact').scrollIntoView({behavior:'smooth'})">Request a Quote</button>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMenu()">🏠 Home</a>
+  <a href="about.html" onclick="toggleMenu()">👥 About us</a>
+  <a href="services.html" onclick="toggleMenu()">⚙️ Services</a>
+  <a href="usecases.html" onclick="toggleMenu()">📊 Use Cases</a>
+  <a href="pricing.html" onclick="toggleMenu()">💰 Pricing</a>
+  <a href="blog.html" onclick="toggleMenu()">📝 Blog</a>
+  <a href="#contact" class="mob-cta" onclick="toggleMenu()">Request a Quote →</a>
+</div>
+
+<!-- ════════════════════ HERO ════════════════════ -->
+<section class="container" style="padding-bottom:40px;">
+  <div class="hero">
+    <div class="hero-text reveal">
+      <h1>Navigating the digital landscape for success</h1>
+      <p>Our digital marketing agency helps businesses grow and succeed online through a range of services including SEO, PPC, social media marketing, and content creation.</p>
+      <a href="#contact" class="btn-dark">Book a Consultation</a>
+    </div>
+    <div class="hero-img reveal">
+      <img src="/images/Illustration.png" alt="">
+  </div>
+    </div>
+</section>
+
+<!-- COMPANY LOGOS -->
+<div class="logos-wrap">
+  <div class="logos-track" id="logosTrack">
+    <div class="litem">⬛ amazon</div>
+    <div class="litem">◉ dribbble</div>
+    <div class="litem">🟠 HubSpot</div>
+    <div class="litem">◈ Notion</div>
+    <div class="litem">▶ NETFLIX</div>
+    <div class="litem">📹 zoom</div>
+    <div class="litem">⬛ amazon</div>
+    <div class="litem">◉ dribbble</div>
+    <div class="litem">🟠 HubSpot</div>
+    <div class="litem">◈ Notion</div>
+    <div class="litem">▶ NETFLIX</div>
+    <div class="litem">📹 zoom</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="container">
+  <div class="section-head reveal">
+    <h2>Services</h2>
+    <p>At our digital marketing agency, we offer a range of services to help businesses grow and succeed online.</p>
+  </div>
+  <div class="services-grid">
+    <div class="scard reveal" onclick="location.href='services.html'">
+      <div>
+        <h3>Search Engine<br>Optimization</h3>
+        <a href="services.html" class="learn-link"><div class="arrow-circle"><i class="fa fa-arrow-up-right"></i></div> Learn more</a>
+      </div>
+      <div class="scard-icon">🔍</div>
+    </div>
+    <div class="scard green reveal" onclick="location.href='services.html'">
+      <div>
+        <h3>Pay-per-click<br>Advertising</h3>
+        <a href="services.html" class="learn-link"><div class="arrow-circle"><i class="fa fa-arrow-up-right"></i></div> Learn more</a>
+      </div>
+      <div class="scard-icon">💰</div>
+    </div>
+    <div class="scard dark reveal" onclick="location.href='services.html'">
+      <div>
+        <h3>Social Media<br>Marketing</h3>
+        <a href="services.html" class="learn-link"><div class="arrow-circle"><i class="fa fa-arrow-up-right"></i></div> Learn more</a>
+      </div>
+      <div class="scard-icon">📱</div>
+    </div>
+    <div class="scard reveal" onclick="location.href='services.html'">
+      <div>
+        <h3>Email<br>Marketing</h3>
+        <a href="services.html" class="learn-link"><div class="arrow-circle"><i class="fa fa-arrow-up-right"></i></div> Learn more</a>
+      </div>
+      <div class="scard-icon">✉️</div>
+    </div>
+    <div class="scard green reveal" onclick="location.href='services.html'">
+      <div>
+        <h3>Content<br>Creation</h3>
+        <a href="services.html" class="learn-link"><div class="arrow-circle"><i class="fa fa-arrow-up-right"></i></div> Learn more</a>
+      </div>
+      <div class="scard-icon">✍️</div>
+    </div>
+    <div class="scard dark reveal" onclick="location.href='services.html'">
+      <div>
+        <h3>Analytics and<br>Tracking</h3>
+        <a href="services.html" class="learn-link"><div class="arrow-circle"><i class="fa fa-arrow-up-right"></i></div> Learn more</a>
+      </div>
+      <div class="scard-icon">📊</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="container" style="padding-top:0;">
+  <div class="cta-banner reveal">
+    <div>
+      <h2>Let's make things happen</h2>
+      <p>Contact us today to learn more about how our digital marketing services can help your business grow and succeed online.</p>
+      <a href="#contact" class="btn-dark">Get your free proposal</a>
+    </div>
+    <svg width="220" height="180" viewBox="0 0 220 180" fill="none">
+      <circle cx="110" cy="90" r="80" fill="#fff" stroke="#eee" stroke-width="2"/>
+      <circle cx="110" cy="60" r="30" fill="#191A23"/>
+      <circle cx="110" cy="60" r="18" fill="#B9FF66"/>
+      <path d="M55 130 Q110 100 165 130 Q165 160 110 165 Q55 160 55 130Z" fill="#191A23"/>
+      <path d="M90 125 Q110 115 130 125" stroke="#B9FF66" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    </svg>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="container" style="padding-top:0;">
+  <div class="section-head reveal">
+    <h2>Case Studies</h2>
+    <p>Explore Real-Life Examples of Our Proven Digital Marketing Successes Through Our Case Studies.</p>
+  </div>
+  <div class="case-strip reveal">
+    <div class="cbox">
+      <p>For a local restaurant, we implemented a targeted PPC campaign that resulted in a 50% increase in website traffic and a 25% increase in sales.</p>
+      <a href="usecases.html">Learn more <i class="fa fa-arrow-right"></i></a>
+    </div>
+    <div class="cbox">
+      <p>For a B2B software company, we developed an SEO strategy that resulted in a first page ranking for key industry keywords and a 200% increase in organic traffic.</p>
+      <a href="usecases.html">Learn more <i class="fa fa-arrow-right"></i></a>
+    </div>
+    <div class="cbox">
+      <p>For a national retail chain, we created a social media marketing campaign that increased their following by 25% and generated a 20% increase in online sales.</p>
+      <a href="usecases.html">Learn more <i class="fa fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- WORKING PROCESS -->
+<section class="container" style="padding-top:0;">
+  <div class="section-head reveal">
+    <h2>Our Working Process</h2>
+    <p>Step-by-Step Guide to Achieving Your Business Goals</p>
+  </div>
+  <div class="proc-list">
+    <div class="proc-item open reveal">
+      <div class="proc-head" onclick="toggleProc(this)">
+        <h3><span class="num">01</span> Consultation</h3>
+        <button class="proc-toggle">−</button>
+      </div>
+      <div class="proc-body">During the initial consultation, we will discuss your business goals and objectives, target audience, and current marketing efforts. This will allow us to understand your needs and tailor our services to best fit your requirements.</div>
+    </div>
+    <div class="proc-item reveal">
+      <div class="proc-head" onclick="toggleProc(this)">
+        <h3><span class="num">02</span> Research and Strategy Development</h3>
+        <button class="proc-toggle">+</button>
+      </div>
+      <div class="proc-body">We conduct in-depth market research, analyze competitors, and identify opportunities. Based on findings, we craft a customized strategy aligned with your business objectives and target audience.</div>
+    </div>
+    <div class="proc-item reveal">
+      <div class="proc-head" onclick="toggleProc(this)">
+        <h3><span class="num">03</span> Implementation</h3>
+        <button class="proc-toggle">+</button>
+      </div>
+      <div class="proc-body">Our team executes the agreed strategy across all relevant channels — creating content, launching campaigns, and setting up tracking systems to monitor performance from day one.</div>
+    </div>
+    <div class="proc-item reveal">
+      <div class="proc-head" onclick="toggleProc(this)">
+        <h3><span class="num">04</span> Monitoring and Optimization</h3>
+        <button class="proc-toggle">+</button>
+      </div>
+      <div class="proc-body">We continuously monitor all campaigns and channels, making data-driven adjustments to optimize performance, reduce costs, and improve results over time.</div>
+    </div>
+    <div class="proc-item reveal">
+      <div class="proc-head" onclick="toggleProc(this)">
+        <h3><span class="num">05</span> Reporting and Communication</h3>
+        <button class="proc-toggle">+</button>
+      </div>
+      <div class="proc-body">You receive regular, transparent reports showing exactly what's working and why. We schedule monthly reviews to discuss results and align on next steps.</div>
+    </div>
+    <div class="proc-item reveal">
+      <div class="proc-head" onclick="toggleProc(this)">
+        <h3><span class="num">06</span> Continual Improvement</h3>
+        <button class="proc-toggle">+</button>
+      </div>
+      <div class="proc-body">Digital marketing never stops evolving. We stay ahead of algorithm changes, emerging platforms, and industry trends to continuously improve your marketing results long-term.</div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="container" style="padding-top:0;">
+  <div class="section-head reveal">
+    <h2>Team</h2>
+    <p>Meet the skilled and experienced team behind our successful digital marketing strategies.</p>
+  </div>
+  <div class="team-grid">
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-profile">
+          <div class="tcard-avatar"><img src="https://i.pravatar.cc/150?img=11" alt="John Smith"></div>
+          <div class="tcard-info"><h4>John Smith</h4><p>CEO and Founder</p></div>
+        </div>
+        <div class="tcard-li"><i class="fa-brands fa-linkedin-in"></i></div>
+      </div>
+      <hr>
+      <p class="desc">10+ years of experience in digital marketing. Expertise in SEO, PPC, and content strategy.</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-profile">
+          <div class="tcard-avatar"><img src="https://i.pravatar.cc/150?img=15" alt="Jane Doe"></div>
+          <div class="tcard-info"><h4>Jane Doe</h4><p>Director of Operations</p></div>
+        </div>
+        <div class="tcard-li"><i class="fa-brands fa-linkedin-in"></i></div>
+      </div>
+      <hr>
+      <p class="desc">7+ years of experience in project management and team leadership. Strong digital marketing background.</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-profile">
+          <div class="tcard-avatar"><img src="https://i.pravatar.cc/150?img=33" alt="Michael Brown"></div>
+          <div class="tcard-info"><h4>Michael Brown</h4><p>Senior SEO Specialist</p></div>
+        </div>
+        <div class="tcard-li"><i class="fa-brands fa-linkedin-in"></i></div>
+      </div>
+      <hr>
+      <p class="desc">5+ years of experience in SEO and content creation. Proficient in keyword research and on-page optimization.</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-profile">
+          <div class="tcard-avatar"><img src="https://i.pravatar.cc/150?img=45" alt="Emily Johnson"></div>
+          <div class="tcard-info"><h4>Emily Johnson</h4><p>PPC Manager</p></div>
+        </div>
+        <div class="tcard-li"><i class="fa-brands fa-linkedin-in"></i></div>
+      </div>
+      <hr>
+      <p class="desc">3+ years of experience in paid search advertising and campaign management.</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-profile">
+          <div class="tcard-avatar"><img src="https://i.pravatar.cc/150?img=52" alt="Brian Williams"></div>
+          <div class="tcard-info"><h4>Brian Williams</h4><p>Social Media Specialist</p></div>
+        </div>
+        <div class="tcard-li"><i class="fa-brands fa-linkedin-in"></i></div>
+      </div>
+      <hr>
+      <p class="desc">4+ years of experience in social media marketing and analytics.</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-profile">
+          <div class="tcard-avatar"><img src="https://i.pravatar.cc/150?img=60" alt="Sarah Kim"></div>
+          <div class="tcard-info"><h4>Sarah Kim</h4><p>Content Creator</p></div>
+        </div>
+        <div class="tcard-li"><i class="fa-brands fa-linkedin-in"></i></div>
+      </div>
+      <hr>
+      <p class="desc">2+ years of experience in writing and editing SEO-optimized content for various industries.</p>
+    </div>
+  </div>
+  <div class="team-footer"><a href="about.html" class="btn-dark">See all team</a></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="container" style="padding-top:0;">
+  <div class="section-head reveal">
+    <h2>Testimonials</h2>
+    <p>Hear from Our Satisfied Clients: Read Our Testimonials to Learn More about Our Digital Marketing Services.</p>
+  </div>
+  <div class="testi-wrap reveal">
+    <div class="testi-viewport">
+      <div class="testi-track" id="homeTrack">
+        <div class="testi-card">
+          <div class="testi-bubble"><p>"We have been working with Positivus for the past year and have seen a significant increase in website traffic and leads as a result of their efforts. The team is professional, responsive, and truly understands our business."</p></div>
+          <div class="testi-author"><h4>John Smith</h4><span>Marketing Director at XYZ Corp</span></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-bubble"><p>"Positivus transformed our online presence completely. Their strategic approach to SEO and content marketing has delivered measurable results month after month. Highly recommend."</p></div>
+          <div class="testi-author"><h4>Jane Doe</h4><span>CEO at Bright Agency</span></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-bubble"><p>"Amazing SEO and marketing services. We highly recommend Positivus to any company looking to grow their online presence. Our organic traffic tripled in just six months."</p></div>
+          <div class="testi-author"><h4>Michael Brown</h4><span>Founder at TechNova</span></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-bubble"><p>"The team at Positivus brought fresh creative ideas to our campaigns. Our social media engagement increased by 180% and we gained thousands of qualified followers."</p></div>
+          <div class="testi-author"><h4>Emily Zhang</h4><span>CMO at GrowthLabs</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-controls">
+      <button onclick="slideTesti('homeTrack','homeDots',-1)"><i class="fa fa-arrow-left"></i></button>
+      <div class="testi-dots" id="homeDots">
+        <div class="tdot active" onclick="goTesti('homeTrack','homeDots',0)"></div>
+        <div class="tdot" onclick="goTesti('homeTrack','homeDots',1)"></div>
+        <div class="tdot" onclick="goTesti('homeTrack','homeDots',2)"></div>
+        <div class="tdot" onclick="goTesti('homeTrack','homeDots',3)"></div>
+      </div>
+      <button onclick="slideTesti('homeTrack','homeDots',1)"><i class="fa fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="container" style="padding-top:0;" id="contact">
+  <div class="section-head reveal">
+    <h2>Contact Us</h2>
+    <p>Connect with Us: Let's Discuss Your Digital Marketing Needs</p>
+  </div>
+  <div class="contact-grid reveal">
+    <div>
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" placeholder="John Smith">
+      </div>
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="john@example.com">
+      </div>
+      <div class="form-group">
+        <label>I want to</label>
+        <div class="radio-group">
+          <label class="radio-opt"><input type="radio" name="type" value="quote" checked> Get a Quote</label>
+          <label class="radio-opt"><input type="radio" name="type" value="consultation"> Book a Call</label>
+          <label class="radio-opt"><input type="radio" name="type" value="other"> Other</label>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Tell us about your project…"></textarea>
+      </div>
+      <button class="btn-dark" style="width:100%;">Send Message</button>
+    </div>
+ 
+    <img src="/images/Illustration (6).png" alt="">
+  </div>
+</section>
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo"><img src="/images/Frame 9.png" alt="Positivus"></div>
+      <div class="footer-nav">
+        <a href="about.html">About us</a>
+        <a href="services.html">Services</a>
+        <a href="usecases.html">Use Cases</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-mid">
+      <div class="footer-contact">
+        <h5>Contact us:</h5>
+        <p>Email: info@positivus.com</p>
+        <p>Phone: 555-567-8901</p>
+        <p>Address: 1234 Main St<br>Moonstone City, Stardust State 12345</p>
+      </div>
+      <div class="footer-newsletter">
+        <h5>Subscribe to our newsletter</h5>
+        <p style="color:#aaa;font-size:14px;">Stay up to date with the latest news and updates.</p>
+        <div class="newsform">
+          <input type="email" placeholder="Your email address">
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Positivus. All Rights Reserved.</p>
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

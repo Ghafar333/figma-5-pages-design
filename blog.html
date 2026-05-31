@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — Positivus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="mainNav">
+  <div class="nav-logo" onclick="location.href='index.html'">
+    <img src="/images/Frame 9.png" alt="Positivus">
+  </div>
+  <ul class="nav-links">
+    <li><a href="about.html">About us</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="usecases.html">Use Cases</a></li>
+    <li><a href="pricing.html">Pricing</a></li>
+    <li><a href="blog.html" class="active">Blog</a></li>
+  </ul>
+  <button class="nav-cta" onclick="location.href='index.html#contact'">Request a Quote</button>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" onclick="toggleMenu()">🏠 Home</a>
+  <a href="about.html" onclick="toggleMenu()">👥 About us</a>
+  <a href="services.html" onclick="toggleMenu()">⚙️ Services</a>
+  <a href="usecases.html" onclick="toggleMenu()">📊 Use Cases</a>
+  <a href="pricing.html" onclick="toggleMenu()">💰 Pricing</a>
+  <a href="blog.html" onclick="toggleMenu()">📝 Blog</a>
+  <a href="index.html#contact" class="mob-cta" onclick="toggleMenu()">Request a Quote →</a>
+</div>
+
+<!-- BLOG CONTENT -->
+<section class="container">
+  <div class="section-head reveal"><h2>Blog</h2><p>Expert insights, marketing strategies, and industry news to help your business grow.</p></div>
+
+  <div class="featured-post reveal">
+    <div>
+      <span class="fp-tag">📊 Featured</span>
+      <div class="fp-meta">May 15, 2024 · 8 min read</div>
+      <h2>PPC vs Organic Marketing: Which One Is Right for Your Business?</h2>
+      <p>In the ever-evolving digital landscape, businesses face an important decision: should they invest in pay-per-click advertising or focus on organic marketing? We break down both strategies to help you decide.</p>
+      <a href="#" class="btn-dark">Read Article</a>
+    </div>
+    <div ><img src="/images/images.png" alt="Featured Post"></div>
+  </div>
+
+  <div class="blog-grid">
+    <div class="blog-card reveal">
+      <div class="blog-card-img"><img src="/images/seo.jpg" alt="SEO Myths"></div>
+      <div class="blog-card-body">
+        <span class="bc-tag">SEO</span>
+        <h3>10 SEO Myths You Need to Stop Believing in 2024</h3>
+        <p>Outdated SEO advice can actually hurt your rankings. We debunk the most common myths and show you what actually works today.</p>
+        <div class="bc-meta"><span>Apr 28, 2024</span><span>6 min read</span></div>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-card-img"><img src="/images/ai digital.jpg" alt="AI in Marketing"></div>
+      <div class="blog-card-body">
+        <span class="bc-tag">AI</span>
+        <h3>Maximizing ROI: How AI is Changing Digital Marketing</h3>
+        <p>Artificial intelligence is transforming how we approach targeting, personalization, and content — here's how to stay ahead.</p>
+        <div class="bc-meta"><span>Apr 14, 2024</span><span>7 min read</span></div>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-card-img"><img src="/images/content m.jpg" alt="Content Marketing"></div>
+      <div class="blog-card-body">
+        <span class="bc-tag">Content</span>
+        <h3>How Content Marketing Drives Long-Term Growth</h3>
+        <p>Content is still king — but only if you do it right. Discover the frameworks and formats that consistently generate results.</p>
+        <div class="bc-meta"><span>Mar 30, 2024</span><span>5 min read</span></div>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-card-img"><img src="/images/social media.webp" alt="Social Media"></div>
+      <div class="blog-card-body">
+        <span class="bc-tag">Social Media</span>
+        <h3>The Art of High-Performing Social Media Campaigns</h3>
+        <p>Not all social media posts are created equal. Learn the creative and strategic principles behind campaigns that go viral.</p>
+        <div class="bc-meta"><span>Mar 12, 2024</span><span>6 min read</span></div>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-card-img"><img src="/images/google a.jpg" alt="Analytics"></div>
+      <div class="blog-card-body">
+        <span class="bc-tag">Analytics</span>
+        <h3>Understanding Google Analytics 4: A Complete Guide</h3>
+        <p>GA4 is a fundamentally different platform. This guide walks you through the key reports, metrics, and configurations you need.</p>
+        <div class="bc-meta"><span>Feb 20, 2024</span><span>9 min read</span></div>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-card-img"><img src="/images/Digital-Marketing-Strategy.jpg" alt="Strategy"></div>
+      <div class="blog-card-body">
+        <span class="bc-tag">Strategy</span>
+        <h3>5 Ways to Strengthen Your Digital Marketing Strategy</h3>
+        <p>Small strategic improvements can compound into significant results. Here are five proven ways to sharpen your marketing approach.</p>
+        <div class="bc-meta"><span>Feb 5, 2024</span><span>4 min read</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-logo"><img src="/images/Frame 9.png" alt="Positivus"></div>
+      <div class="footer-nav">
+        <a href="about.html">About us</a>
+        <a href="services.html">Services</a>
+        <a href="usecases.html">Use Cases</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="blog.html">Blog</a>
+      </div>
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2024 Positivus. All Rights Reserved.</p><a href="#">Privacy Policy</a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
